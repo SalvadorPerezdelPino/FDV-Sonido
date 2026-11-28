@@ -13,6 +13,11 @@ Incrementar el valor del parámetro Spread
 Cambiar la configuración de Min Distance y Max Distance
 Cambiar la curva de Logarithmic Rollof a Linear Rollof
 
+Para este apartado se ha colocado en una esfera el audio source y se le ha dotado de movimiento en una dirección para que se pueda alejar de la cámara.
+Modificando el valor de Spread noto una diferencia espacial del sonido. Parece que en los altavoces cambia la dirección desde la que está sonando el sonido.
+Al modificar el valor de Min Distance, la atenuación del sonido al alejarse se produce de manera más tardía cuanto mayor es este valor. En el caso de Max Distance, finaliza la atenuación más rápido cuanto menor sea el valor.
+Cambiar la curva de logarítmica a lineal hace que la atenuación que se produce sea mas suave y no suene tan abrupta.
+
 > Tarea 3: Configurar un mezclador de sonidos, aplica a uno de los grupo un filtro de echo y el resto de filtros libre. Configura cada grupo y masteriza el efecto final de los sonidos que estás mezclando. Explica los cambios que has logrado con tu mezclador.
 
 > Tarea 4: Implementar un script que al pulsar la tecla p accione el movimiento de una esfera en la escena y reproduzca un sonido en bucle hasta que se pulse la tecla s.

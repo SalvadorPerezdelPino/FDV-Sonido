@@ -1,4 +1,5 @@
 {
+    "version": 1,
     "name": "InputSystem_Actions",
     "maps": [
         {
@@ -986,6 +987,34 @@
                     "processors": "",
                     "groups": "XR",
                     "action": "TrackedDeviceOrientation",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "Sound",
+            "id": "85dbd557-ce47-45b7-a30e-52375068aa2b",
+            "actions": [
+                {
+                    "name": "MoveFast",
+                    "type": "Button",
+                    "id": "a712212e-d96d-4178-9241-8d12f2e6531d",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "95220e57-11da-4437-98ee-8a71139a0a39",
+                    "path": "<Keyboard>/m",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MoveFast",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
