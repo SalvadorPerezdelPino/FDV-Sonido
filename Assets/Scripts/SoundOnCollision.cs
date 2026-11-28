@@ -11,17 +11,28 @@ public class SoundOnCollision : MonoBehaviour
     private Rigidbody _rb;
     [SerializeField]
     private AudioSource _source;
+    [SerializeField]
+    private AudioSource _stepSource;
+    [SerializeField]
+    private float _stepDistance = 1.0f;
 
     private Vector2 _direction;
+    private Vector3 _lastStepPosition;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         _moveAction.action.Enable();
+        _lastStepPosition = transform.position;
     }
 
     void Update()
     {
         _direction = _moveAction.action.ReadValue<Vector2>();
+        if (Vector3.Distance(transform.position, _lastStepPosition) > _stepDistance)
+        {
+            _stepSource.Play();
+            _lastStepPosition = transform.position;
+        }
     }
   // Update is called once per frame
     void FixedUpdate()

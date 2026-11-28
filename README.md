@@ -80,7 +80,27 @@ Para utilizar la velocidad en la colisión podemos aprovechar la propiedad relat
 
 > Tarea 7: Agregar un sonido de fondo a la escena que se esté reproduciendo continuamente desde que esta se carga. Usar un mezclador para los sonidos.
 
+![Música de fondo](./Media/background_music.png)
+
+Configuramos la fuente de sonido como al principio de la tarea. Esta vez, se añade el output con el mezclador de sonido, dentro del grupo de músicas que habíamos definido anteriormente.
+
 > Tarea 8: Crear un script para simular el sonido que hace el cubo-player cuando está movimiento en contacto con el suelo (mecánica para reproducir sonidos de pasos).
+
+Como estoy usando una caja y no un modelo 3D, no utilizo el animator para indicar los pasos. En este caso, mediante código se comprueba la distancia recorrida desde el último paso. Si supera la distancia del paso, este suena y se vuelve a contabilizar:
+
+```cs
+void Update()
+{
+    _direction = _moveAction.action.ReadValue<Vector2>();
+    if (Vector3.Distance(transform.position, _lastStepPosition) > _stepDistance)
+    {
+        _stepSource.Play();
+        _lastStepPosition = transform.position;
+    }
+}
+```
+
+Si se añadiese saltos en el juego, deberían ponerse flags para que no suene mientras está saltando.
 
 > Tarea 9: En la escena de tus ejercicios 2D incorpora efectos de sonido ajustados a los siguientes requisitos:
 Crea un grupo SFX en el AudioMixer para eventos:
