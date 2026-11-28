@@ -20,6 +20,10 @@ Cambiar la curva de logarítmica a lineal hace que la atenuación que se produce
 
 > Tarea 3: Configurar un mezclador de sonidos, aplica a uno de los grupo un filtro de echo y el resto de filtros libre. Configura cada grupo y masteriza el efecto final de los sonidos que estás mezclando. Explica los cambios que has logrado con tu mezclador.
 
+En el mezclador se han creado tres grupos de ejemplo: música, voces y efectos de sonido. A las voces se le ha aplicado el efecto echo simulando que está en un espacio grande. A la música se le ha puesto un filtro lowpass y al ambiente, un SFX Reverb para afinar los diferentes sonidos a la situación.
+
+![Mezclador](./Media/mixer.png)
+
 > Tarea 4: Implementar un script que al pulsar la tecla p accione el movimiento de una esfera en la escena y reproduzca un sonido en bucle hasta que se pulse la tecla s.
 
 > Tarea 5:  Implementar un script en el que el cubo-player al colisionar con las esferas active un sonido.
