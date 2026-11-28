@@ -33,6 +33,8 @@ public class SoundOnCollision : MonoBehaviour
     {
         if (collision.collider.CompareTag("Sphere"))
         {
+            float volume = collision.relativeVelocity.magnitude / 5.0f;
+            _source.volume = volume;
             _source.Play();
         }
     }

@@ -64,6 +64,20 @@ Y se le asigna la etiqueta Sphere a las esferas.
 
 > Tarea 6: Modificar el script anterior para que según la velocidad a la que se impacte, el cubo lance un sonido más fuerte o más débil.
 
+```cs
+void OnCollisionEnter(Collision collision)
+{
+    if (collision.collider.CompareTag("Sphere"))
+    {
+        float volume = collision.relativeVelocity.magnitude / 5.0f;
+        _source.volume = volume;
+        _source.Play();
+    }
+}
+```
+
+Para utilizar la velocidad en la colisión podemos aprovechar la propiedad relativeVelocity, que indica la diferencia de velocidades a las que se encuentran los objetos al chocar. Esa propiedad la pasamos al volumen de la fuente de audio y el resto del script es exactamente igual.
+
 > Tarea 7: Agregar un sonido de fondo a la escena que se esté reproduciendo continuamente desde que esta se carga. Usar un mezclador para los sonidos.
 
 > Tarea 8: Crear un script para simular el sonido que hace el cubo-player cuando está movimiento en contacto con el suelo (mecánica para reproducir sonidos de pasos).
