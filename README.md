@@ -48,6 +48,20 @@ En el script, se ha asignado en el editor las acciones correspondientes y la fue
 
 > Tarea 5:  Implementar un script en el que el cubo-player al colisionar con las esferas active un sonido.
 
+Para que colisione el cubo con las esferas hacemos que sean dinámicos. El código de movimiento implica físicas, por lo que se utiliza en el `FixedUpdate()`. Para la colisión y el sonido, el script es:
+
+```cs
+void OnCollisionEnter(Collision collision)
+{
+    if (collision.collider.CompareTag("Sphere"))
+    {
+        _source.Play();
+    }
+}
+```
+
+Y se le asigna la etiqueta Sphere a las esferas.
+
 > Tarea 6: Modificar el script anterior para que según la velocidad a la que se impacte, el cubo lance un sonido más fuerte o más débil.
 
 > Tarea 7: Agregar un sonido de fondo a la escena que se esté reproduciendo continuamente desde que esta se carga. Usar un mezclador para los sonidos.
