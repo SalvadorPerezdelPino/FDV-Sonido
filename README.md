@@ -111,3 +111,50 @@ Crea un grupo Ambiente:
 Crea un sonido de fondo acorde con el ambiente
 Agrega una zona específica del juego en que el ambiente cambie de sonido
 Crea un grupo para música: Crea un loop de música de fondo acorde al tono del juego
+
+Para esta tarea se ha abierto el proyecto de Mecánicas 2D y trabajado sobre dicho proyecto.
+Se han creado los sonidos correspondientes para cada tipo de evento y posteriormente se ha aplicado cada uno en función de la situación:
+
+En el caso del aterrizaje del personaje:
+
+```cs
+private void StopJump()
+{
+    _isJumping = false;
+    _jumpRequested = false;
+    _rb.linearVelocity = new Vector2(_rb.linearVelocityX, 0);
+    _landSource.Play();
+}
+```
+
+En el salto:
+
+```cs
+void FixedUpdate()
+{
+    _rb.linearVelocityX = _direction * _speed;
+
+    if (_jumpRequested == true && !_isJumping)
+    {
+        _rb.AddForce(transform.up * _thrust * (_coins * 0.5f + 1), ForceMode2D.Impulse);
+        _isJumping = true;
+        _jumpRequested = false;
+        _jumpSource.Play();
+    }
+}
+```
+
+En esta práctica no hay sistema de vidas, pero sí de recolección:
+
+```cs
+else if (collision.collider.CompareTag("Coin"))
+{
+    _coins++;
+    _coinText.text = _coins.ToString();
+    _coinSource.Play();
+    Destroy(collision.gameObject);
+}
+```
+
+Para la música de fondo, se coloca con Play on Awake y loop para el bucle. En el caso del área a reproducir, con utilizar un BoxCollider2D que detecta el área en el que entra el jugador y cambia el sonido a reproducir, tendría el efecto de entrar a una zona de un videojuego.
+En definitiva, las diferentes fuentes de sonido se asocian al grupo de SFX y se reproducen cuando sea necesario en función de los diferentes eventos disparados.
