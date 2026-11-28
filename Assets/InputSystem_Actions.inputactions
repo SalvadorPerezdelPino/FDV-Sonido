@@ -1004,17 +1004,37 @@
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true
+                },
+                {
+                    "name": "StopSound",
+                    "type": "Button",
+                    "id": "56e6140d-b93b-468c-8f34-e5962b3e58ad",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
                 }
             ],
             "bindings": [
                 {
                     "name": "",
                     "id": "95220e57-11da-4437-98ee-8a71139a0a39",
-                    "path": "<Keyboard>/m",
+                    "path": "<Keyboard>/p",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
                     "action": "MoveFast",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "8d0a6c60-2799-4c4b-a08c-b5cecb27a66c",
+                    "path": "<Keyboard>/s",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "StopSound",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

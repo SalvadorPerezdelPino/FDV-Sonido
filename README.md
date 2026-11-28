@@ -26,6 +26,26 @@ En el mezclador se han creado tres grupos de ejemplo: música, voces y efectos d
 
 > Tarea 4: Implementar un script que al pulsar la tecla p accione el movimiento de una esfera en la escena y reproduzca un sonido en bucle hasta que se pulse la tecla s.
 
+```cs
+void Update()
+{
+    if (_moveAndSoundAction.action.WasPressedThisFrame())
+    {
+        _speed = 10.0f;
+        _source.Play();
+    }
+    if (_stopSoundAction.action.WasPressedThisFrame())
+    {
+        _speed = 0.0f;
+        _source.Stop();
+    }
+
+    transform.Translate(_speed * Time.deltaTime, 0, 0);
+}
+```
+
+En el script, se ha asignado en el editor las acciones correspondientes y la fuente de audio. Para reproducirla, se utiliza `Play()`, mientras que para detenerla por completo, `Stop()`. Para reproducirlo en bucle se activa loop y se desactiva play on awake.
+
 > Tarea 5:  Implementar un script en el que el cubo-player al colisionar con las esferas active un sonido.
 
 > Tarea 6: Modificar el script anterior para que según la velocidad a la que se impacte, el cubo lance un sonido más fuerte o más débil.
