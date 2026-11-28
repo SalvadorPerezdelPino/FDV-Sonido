@@ -157,4 +157,4 @@ else if (collision.collider.CompareTag("Coin"))
 ```
 
 Para la música de fondo, se coloca con Play on Awake y loop para el bucle. En el caso del área a reproducir, con utilizar un BoxCollider2D que detecta el área en el que entra el jugador y cambia el sonido a reproducir, tendría el efecto de entrar a una zona de un videojuego.
-En definitiva, las diferentes fuentes de sonido se asocian al grupo de SFX y se reproducen cuando sea necesario en función de los diferentes eventos disparados.
+En definitiva, las diferentes fuentes de sonido se asocian al grupo de SFX para los efectos, la música de fondo en el grupo Music y el sonido de fondo en Ambiente. Se reproducen cuando sea necesario en función de los diferentes eventos disparados y las situaciones del juego.
