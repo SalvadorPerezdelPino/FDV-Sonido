@@ -1,1 +1,36 @@
 # Sonido
+
+> Tarea 1: Configurar una escena simple en 3D con un objeto cubo que hará de player y varias esferas de color. Agregar un objeto AudioSource desde el menú GameObject → Audio 
+Seleccionar un clip de audio en algún paquete de la Asset Store de tu gusto y adjuntarlo a una esfera. El audio se debe reproducir en cuanto se carga la escena y en bucle.
+
+Para el sonido se ha colocado la siguiente pista de audio: https://freesound.org/people/josefpres/sounds/882749/
+
+Se configura con la opción de Play on Awake para que se reproduzca desde el inicio y Loop para reproducir en bucle.
+![Audio general](./Media/task1.png)
+
+> Tarea 2: En la escena anterior crea un objeto con una fuente de audio a la que le configures el efecto Doppler elevado y que se mueva al pulsar la tecla m a una velocidad alta. Explica los efectos que produce:
+Incrementar el valor del parámetro Spread
+Cambiar la configuración de Min Distance y Max Distance
+Cambiar la curva de Logarithmic Rollof a Linear Rollof
+
+> Tarea 3: Configurar un mezclador de sonidos, aplica a uno de los grupo un filtro de echo y el resto de filtros libre. Configura cada grupo y masteriza el efecto final de los sonidos que estás mezclando. Explica los cambios que has logrado con tu mezclador.
+
+> Tarea 4: Implementar un script que al pulsar la tecla p accione el movimiento de una esfera en la escena y reproduzca un sonido en bucle hasta que se pulse la tecla s.
+
+> Tarea 5:  Implementar un script en el que el cubo-player al colisionar con las esferas active un sonido.
+
+> Tarea 6: Modificar el script anterior para que según la velocidad a la que se impacte, el cubo lance un sonido más fuerte o más débil.
+
+> Tarea 7: Agregar un sonido de fondo a la escena que se esté reproduciendo continuamente desde que esta se carga. Usar un mezclador para los sonidos.
+
+> Tarea 8: Crear un script para simular el sonido que hace el cubo-player cuando está movimiento en contacto con el suelo (mecánica para reproducir sonidos de pasos).
+
+> Tarea 9: En la escena de tus ejercicios 2D incorpora efectos de sonido ajustados a los siguientes requisitos:
+Crea un grupo SFX en el AudioMixer para eventos:
+Movimiento del personaje: Crea sonidos específicos para saltos y aterrizajes.
+Interacción y recolección de objetos: Diseña sonido para la recolección de objetos.
+Indicadores de salud/vida: Diseña un sonido breve y distintivo para cada cambio en el estado de salud (por ejemplo, ganar o perder vida).
+Crea un grupo Ambiente:
+Crea un sonido de fondo acorde con el ambiente
+Agrega una zona específica del juego en que el ambiente cambie de sonido
+Crea un grupo para música: Crea un loop de música de fondo acorde al tono del juego
